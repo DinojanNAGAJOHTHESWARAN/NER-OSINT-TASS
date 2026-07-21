@@ -1,0 +1,26 @@
+# Environnement virtuel
+venv/
+
+# Secrets — ne jamais committer
+.env
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Fichiers générés (gros volumes)
+corpus.json
+corpus_enriched.json
+selection_for_annotation.json
+annotations.json
+annotations_readable_sample.json
+train.spacy
+dev.spacy
+config.cfg
+
+# Modèle entraîné (trop lourd pour GitHub)
+output/
+
+# macOS
+.DS_Store

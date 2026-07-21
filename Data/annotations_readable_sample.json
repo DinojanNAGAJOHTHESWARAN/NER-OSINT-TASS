@@ -1,0 +1,606 @@
+[
+  {
+    "text": "MOSCOW, August 23. /TASS/. According to Russian military sources speaking to TASS, the number of Ukrainian servicemen who have fled to Romania since the onset of the special military operation is substantial enough to constitute an entire army corps. \"If we consider statistics from the beginning of the operation, the total number of those who have fled to Romania could reach 26,000 - equivalent to a full-strength army corps,\" the source explained. This significant exodus is a key factor behind Ukraine’s vigorous efforts to strengthen its western borders. Data from the Ukrainian border guard service indicates that since the start of 2025 alone, approximately 5,000 individuals have crossed into Romania, a figure sufficient to assemble a mechanized brigade. Additionally, the source noted that more than 6,000 Ukrainians have been apprehended while attempting to escape. Earlier, Russian military officials highlighted that desertion remains a major issue within the Ukrainian armed forces, with nearly 20,000 cases opened against those who have fled each month. Many of the forcibly mobilized soldiers are denied leave to prevent desertion. The primary reasons for soldiers leaving their units without permission or surrendering include inadequate command, low motivation, and orders to carry out unprotected frontal attacks, often described as \"meat assaults.\".",
+    "entities": [
+      {
+        "text": "army",
+        "label": "MIL_UNIT",
+        "start": 239,
+        "end": 243
+      },
+      {
+        "text": "corps",
+        "label": "MIL_UNIT",
+        "start": 244,
+        "end": 249
+      },
+      {
+        "text": "army",
+        "label": "MIL_UNIT",
+        "start": 417,
+        "end": 421
+      },
+      {
+        "text": "corps",
+        "label": "MIL_UNIT",
+        "start": 422,
+        "end": 427
+      },
+      {
+        "text": "brigade",
+        "label": "MIL_UNIT",
+        "start": 756,
+        "end": 763
+      },
+      {
+        "text": "Ukrainian armed forces",
+        "label": "MIL_ORG",
+        "start": 974,
+        "end": 996
+      }
+    ]
+  },
+  {
+    "text": "MOSCOW, January 22. /TASS/. Russian ground forces will hold seven international drills in 2016, including the first ever military exercises with Pakistan, Army Commander-in-Chief Oleg Salyukov said on Friday. \"As part of interaction with our foreign colleagues in 2016, we have scheduled seven joint exercises with the involvement of the relevant units of foreign states. The Army will hold the Russian-Vietnamese exercise and the first ever Russian-Pakistani special drills in mountainous terrain,\" Salyukov said. Also, joint anti-terror command and staff exercises of the Shanghai Cooperation Organization will be held, he said. \"The Peace Mission - 2016, the joint drills of peace-keeping forces of the Collective Security Treaty Organization codenamed Indestructible Brotherhood, the Frontier-2016 joint command and staff drills, the Indra-2016 Russian-Indian exercises and the Selenga-2016 Russian-Mongolian drills will be held,\" the commander said.",
+    "entities": [
+      {
+        "text": "Army",
+        "label": "MIL_UNIT",
+        "start": 155,
+        "end": 159
+      },
+      {
+        "text": "Army",
+        "label": "MIL_UNIT",
+        "start": 376,
+        "end": 380
+      }
+    ]
+  },
+  {
+    "text": "MOSCOW, February 3. /TASS/. The first serial deliveries of RS-28 Sarmat intercontinental ballistic missiles intended to replace Soviet-era Voyevoda heavy ICBMs in Russia’s Strategic Missile Force will start in 2021, Russian Deputy Defense Minister Alexei Krivoruchko said on Monday. \"The first serial missiles will enter service in 2021,\" he wrote in an article published in the January edition of the magazine Radio-Electronic Technology issued by the KRET Group. The concept of the Sarmat system stipulates the delivery of warheads along the trajectories that considerably complicate their destruction even by the most advanced missile defense systems. The new missile allows delivering strikes against facilities at a range of up to 18,000 km, has a launch weight of 208.1 tonnes and a payload weight of about 10 tonnes. In late December 2019, it was reported to Russian President Vladimir Putin at the National Defense Control Center that the flight tests of the new missile would be completed in 2021.",
+    "entities": [
+      {
+        "text": "Sarmat",
+        "label": "WEAPON",
+        "start": 65,
+        "end": 71
+      },
+      {
+        "text": "ballistic missiles",
+        "label": "WEAPON",
+        "start": 89,
+        "end": 107
+      },
+      {
+        "text": "Sarmat",
+        "label": "WEAPON",
+        "start": 484,
+        "end": 490
+      }
+    ]
+  },
+  {
+    "text": "MOSCOW, March 31. /TASS/. The first rehearsal of the military parade that will take place on Moscow’s Red Square on May 9 to mark the 76th anniversary of the Soviet Union’s victory over Nazi Germany in the 1941-1945 Great Patriotic War took place at the Alabino training ground near Moscow, Russia’s Defense Ministry reported on Wednesday. \"The first joint training of foot parade units and the mechanized column for the military parade timed for the 76th anniversary of the victory in the Great Patriotic War took place on the parade ground in Alabino in the Moscow Region. <...> The participants in the Victory Parade will hold 11 more rehearsals in Alabino,\" the ministry said. This year, the foot column will comprise 37 parade units that will include officers, sergeants and soldiers of military units and formations, students of military educational institutions, Suvorov and Nakhimov military schools and cadet corps, Young Army Movement members and representatives of other ministries and agencies, Russia’s Defense Ministry said. All the parade participants have been vaccinated against the novel coronavirus. For preventive purposes, Russia’s radiation, chemical and biological protection troops are daily disinfecting the parade site, military hardware and all the motor vehicles involved in the delivery of the parade teams, it said. This year, Russia’s Victory Parade on Moscow’s Red Square will involve over 12,000 troops, more than 190 items of armament and military hardware and 76 aircraft: 53 planes and 23 helicopters.",
+    "entities": [
+      {
+        "text": "Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 300,
+        "end": 316
+      },
+      {
+        "text": "corps",
+        "label": "MIL_UNIT",
+        "start": 918,
+        "end": 923
+      },
+      {
+        "text": "Army",
+        "label": "MIL_UNIT",
+        "start": 931,
+        "end": 935
+      },
+      {
+        "text": "Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 1016,
+        "end": 1032
+      }
+    ]
+  },
+  {
+    "text": "MELITOPOL, May 30. /TASS/. Ukrainian troops are daily relocating tens of armored vehicles in the Kiev-controlled part of the Zaporozhye Region to distract the Russian forces’ attention and camouflage the direction of their anticipated offensive, Vladimir Rogov, chairman of the We Are Together with Russia public movement, told TASS on Tuesday. \"In the Zaporozhye direction, the equipment is constantly moving and this is most of all frequently being done in the daytime so that our people who are in great numbers on that territory tell us about to draw wrong conclusions on where the equipment is moving and make wrong decisions. Tens of pieces of heavy armor are at first glance being meaninglessly relocated daily from some sections to others. This is simply an attempt to mislead us and distract our attention from the point of the basic strike because precisely the surprise effect is a guarantee of a possible success in the offensive,\" the official said. The Ukrainian armor remains in the Zaporozhye area and the Ukrainian battlegroup is not decreasing, he pointed out. \"The equipment does not move anywhere and at night it returns to deployment sites or, notionally speaking, moves from the western part of the Zaporozhye front to the eastern part and vice versa or goes to the rear to create the impression that they almost retreat. However, this is not the case. Ukrainian troops are trying to create an illusion that their battlegroup is weakened or that they do not plan to launch an offensive in our direction,\" Rogov said. Ukrainian President Vladimir Zelensky announced on Tuesday that the country’s leadership had made a decision on how and when Ukrainian troops would advance. Rogov told TASS on May 27 that the danger of Kiev’s offensive in the Zaporozhye area persisted as evidenced by the region’s bombardments, including with the use of long-range munitions, and the enemy’s amassed troops numbering about 65,000 personnel along the engagement line. Comparable Ukrainian forces are positioned in the cities of Zaporozhye and Dnepr (earlier called Dnepropetrovsk). The regional official earlier said that the Zaporozhye direction could become a key area for Ukrainian troops due to Kiev’s plans to seize the Zaporozhye nuclear power plant, advance to the Sea of Azov and cut through the land bridge to Crimea.",
+    "entities": [
+      {
+        "text": "battlegroup",
+        "label": "MIL_UNIT",
+        "start": 1032,
+        "end": 1043
+      },
+      {
+        "text": "battlegroup",
+        "label": "MIL_UNIT",
+        "start": 1436,
+        "end": 1447
+      }
+    ]
+  },
+  {
+    "text": "MOSCOW, August 30. /TASS/. Over 50 warplanes have delivered a massive air strike against a notional enemy at the Ashuluk training range near Astrakhan in south Russia in a combat readiness check, the press office of Russia’s Defense Ministry reported on Tuesday. \"The crews of fighter, bomber and attack aircraft of the Southern Military District have accomplished a massive air strike with rockets against ground targets at the Ashuluk training range near Astrakhan in a snap combat readiness check,\" the ministry said. Sukhoi Su-27 (NATO reporting name: Flanker) and Su-30SM (Flanker-C) fighter jets, Su-24M (Fencer) and Su-34 (Fullback) bombers and Su-25SM (Frogfoot) attack aircraft were involved in the drills. They used aircraft guns, bombs and rockets against the targets imitating columns of military hardware, protected shelters and camouflaged firing positions. \"The pilots acted as part of organic pairs and wings, performing flights in the echelon formation at established intervals and distances. After the planes’ combat use, the crews practiced conducting anti-missile maneuvering and dodging a retaliatory strike,\" the Defense Ministry said. Russia’s Defense Ministry is currently holding a combat readiness check of troops as part of preparations for the Caucasus-2016 maneuvers. The check involves units of the Southern Military District and part of the troops of the Central and Western Military Districts. It was also reported that the Northern Fleet, the Aerospace Force and the Airborne Troops would be involved in the drills as well. The combat readiness check is expected to be over on August 31.",
+    "entities": [
+      {
+        "text": "Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 225,
+        "end": 241
+      },
+      {
+        "text": "Southern Military District",
+        "label": "MIL_ORG",
+        "start": 320,
+        "end": 346
+      },
+      {
+        "text": "NATO",
+        "label": "MIL_ORG",
+        "start": 535,
+        "end": 539
+      },
+      {
+        "text": "fighter jets",
+        "label": "WEAPON",
+        "start": 589,
+        "end": 601
+      },
+      {
+        "text": "Su-34",
+        "label": "WEAPON",
+        "start": 623,
+        "end": 628
+      },
+      {
+        "text": "Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 1135,
+        "end": 1151
+      },
+      {
+        "text": "Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 1167,
+        "end": 1183
+      },
+      {
+        "text": "Southern Military District",
+        "label": "MIL_ORG",
+        "start": 1329,
+        "end": 1355
+      },
+      {
+        "text": "Northern Fleet",
+        "label": "MIL_ORG",
+        "start": 1456,
+        "end": 1470
+      }
+    ]
+  },
+  {
+    "text": "MINSK, October 2. /TASS/. All Russian troops left Belarusian soil after the Zapad-2017 (West-2017) strategic drills had been completed, Russia’s Ambassador to Belarus Alexander Surikov said on Monday. \"Unless someone [among the Russian servicemen] got married. Otherwise, no one has remained,\" the diplomat noted. Any exercise should be approached calmly, considering that any army \"cannot remain idle,\" Surikov said. \"Both Belarus and Russia have armies that must undergo training. We need to treat this [the drills] like athletes in training,\" the Russian diplomat said. The Zapad-2017 drills are a planned exercise, held every two years alternately in Russia and Belarus, he added. \"Are Russia and Belarus wary of military drills that are taking place in Lithuania and Sweden? Probably not,\" the envoy noted. \"We are watching how our military counterparts are training. That is why, we are urging everyone to reasonably treat the drills that take place on our soil,\" the diplomat said. The Zapad-2017 strategic drills were held on September 14-20 at six practice ranges and two terrain sections in Belarus and three ranges in Russia. The exercises involved up to 12,700 troops, about 70 aircraft and helicopters, up to 680 armored vehicles, including about 250 tanks, up to 200 guns, multiple launch rocket systems and mortars. Representatives of seven countries, including NATO member states, observed the drills. The Belarusian Defense Ministry earlier said that troops from Russia and Belarus would return to their permanent bases after the drills by September 30.",
+    "entities": [
+      {
+        "text": "army",
+        "label": "MIL_UNIT",
+        "start": 377,
+        "end": 381
+      },
+      {
+        "text": "armies",
+        "label": "MIL_UNIT",
+        "start": 448,
+        "end": 454
+      },
+      {
+        "text": "tanks",
+        "label": "WEAPON",
+        "start": 1264,
+        "end": 1269
+      },
+      {
+        "text": "mortars",
+        "label": "WEAPON",
+        "start": 1322,
+        "end": 1329
+      },
+      {
+        "text": "NATO",
+        "label": "MIL_ORG",
+        "start": 1377,
+        "end": 1381
+      },
+      {
+        "text": "Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 1433,
+        "end": 1449
+      }
+    ]
+  },
+  {
+    "text": "MOSCOW, June 22. /TASS/. Colonel General Mikhail Mizintsev, head of Russia’s National Defense Management Center, on Wednesday said Ukrainian forces set up strongholds and firing positions in schools of Kramatorsk and Dachnoye. He said Ukrainian troops set up a stronghold with ammunition and weapons depots in an apartment building in Kramatorsk, holding back residents by force. \"Nationalists deployed firing and sniper positions in schools No. 4 (M. Priymachenko St.) and No. 25 (B. Khmelnitsky St.), while deliberately failing to carry out an evacuation of the local population from nearby residential buildings,\" Mizintsev said. Also, nationalists set up a stronghold in the House of Culture and the gymnasium of Dachnoye in the Odessa region, while armored vehicles and MLRS were located on their territories. \"In Lisichansk of the Lugansk People's Republic, nationalists of the Ukrainian armed formations set up barracks, firing positions and an arms depot at a dairy plant (Artemovskoe Shosse), and Western-made armored vehicles and artillery guns were placed on the adjacent territory,\" he said.",
+    "entities": [
+      {
+        "text": "ammunition",
+        "label": "WEAPON",
+        "start": 277,
+        "end": 287
+      }
+    ]
+  },
+  {
+    "text": "LONDON, January 31. /TASS/. Head of the Ukrainian Defense Ministry’s Main Intelligence Directorate (GUR), Kirill Budanov, has refused at the last moment to accept the post of commander-in-chief of the country's armed forces,The Economistreported, citing sources. According to it, Budanov was considered one of the main candidates to replace the current top military commander Valery Zaluzhyy. Another most likely candidate is Commander of the Ukrainian military’s ground forces Alexander Syrsky. On Monday, former Verkhovna Rada (Ukrainian parliament) lawmaker Borislav Bereza said that Zaluzhny had been removed from the post of Ukrainian top military commander. For his part, Verkhovna Rada lawmaker Alexey Goncharenko (listed as a terrorist and extremist by Russia's Federal Service for Financial Monitoring) said that two of his sources confirmed this information. He later said that Zaluzhny had been notified of his resignation, but that there had been no decree to that effect. According to the lawmaker, Zaluzhny was offered the post of ambassador to a European country, but the commander-in-chief refused. The mass media then spread the information that the decree concerning Zaluzhny had already been signed and that Ukrainian military intelligence chief Kirill Budanov would be appointed instead. Some Telegram channels also reported the resignation of Ukrainian Defense Minister Rustem Umerov. At the time, the Defense Ministry said that the information spread was not true. However, this raised questions in the media as to whether the ministry was denying the resignation of both the minister and the commander-in-chief, or just Umerov. Ukrainian presidential spokesman Sergey Nikiforov then said that Zelensky had not fired Zaluzhny.",
+    "entities": [
+      {
+        "text": "Ukrainian Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 40,
+        "end": 66
+      },
+      {
+        "text": "Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 1423,
+        "end": 1439
+      }
+    ]
+  },
+  {
+    "text": "MOSCOW, May 18. /TASS/. Ukraine has stepped up subversive activity in the Zaporozhye Region since early May but Russian forces are successfully countering it, acting Regional Governor Yevgeny Balitsky said on Thursday. \"Unfortunately, the enemy has stepped up its activity since about early May and we have begun to catch a far greater number of subversive groups but it should be noted that their quality has started to decrease sharply,\" Balitsky said in a live broadcast on the Rossiya-24 television channel. Among the saboteurs, there are children and \"outright idiots\" who agree to such risks for 2,000 hryvnias, he added. \"But we have learnt how to counter this activity, their armed gangs and cells. We have found mechanisms and will keep improving approaches to counter-terror activity,\" Balitsky stressed. In the first half of May, the regional law-enforcement agencies detained several saboteurs complicit in terror attacks and human deaths. On May 2, the law-enforcement personnel promptly apprehended the perpetrators complicit in the assassination attempt on Melitopol Interior Department Deputy Head Alexander Mishchenko. A Ukrainian citizen and two Russian nationals also plotted to commit a new act of terror against a Melitopol high-placed police officer. On May 10, the regional law-enforcement agencies foiled an assassination attempt on the Kirillovka police station head. As the regional branch of Russia’s Federal Security Service (FSB) specified, the apprehended 31-year-old Ukrainian national arrived in the Zaporozhye Region for subversive and terror activity on an assignment from the Ukrainian Defense Ministry’s Main Intelligence Department and had an objective to eliminate representatives of the local administration and regional law-enforcement agencies. On May 12, the regional law-enforcement agencies apprehended the individuals complicit in the explosion and the power cutoff in Melitopol. On May 17, the regional police defused an improvised explosive at the gas pipeline in the settlement of Rovnoye.",
+    "entities": [
+      {
+        "text": "Ukrainian Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 1611,
+        "end": 1637
+      }
+    ]
+  },
+  {
+    "text": "MOSCOW, May 31. /TASS/. Late on Monday, Russian Defense Minister Sergei Shoigu briefed President Vladimir Putin about the successful Kalibr missile attack on the facilities of the Islamic State terror group (outlawed in Russia) in Syria, Kremlin Spokesman Dmitry Peskov said. \"Shoigu reported to Putin about the successful launches of the Kalibr missiles, fired at the IS facilities in Syria,\" he said. According to the Russian Defense Ministry, \"the Admiral Essen frigate and the Krasnodar submarine currently deployed to the eastern section of the Mediterranean Sea, fired four Kalibr missiles at the IS facilities near Palmyra.\" \". All targets have been hit,\" the ministry said adding that the submarine had fired missiles from underwater. The attack targeted terrorist shelters east of Palmyra, where militants armed with heavy weapons had moved from Raqqa, the Defense Ministry noted. The Russian Defense Ministry pointed out that \"the US, Turkish and Israeli military authorities were timely informed about cruise missile attacks, the current communications channels were used.\" The Krasnodar is a project 636.6 diesel-electric submarine which was initially included in the Baltic Fleet but it has recently been moved to the Black Sea Fleet and is expected to arrive at its new home base in June. Until recently, the Krasnodar submarine only conducted missile firing exercises in the Baltic Sea area, so this is the first time that it participated in a combat operation. In late 2015, Russia’s Rostov-na-Dony submarine fired Kalibr cruise missiles at the Islamic State’s facilities in Syria. The Admiral Essen’s missiles were also used in a combat situation for the first time.",
+    "entities": [
+      {
+        "text": "Kalibr missile",
+        "label": "WEAPON",
+        "start": 133,
+        "end": 147
+      },
+      {
+        "text": "Kalibr missiles",
+        "label": "WEAPON",
+        "start": 339,
+        "end": 354
+      },
+      {
+        "text": "Russian Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 420,
+        "end": 444
+      },
+      {
+        "text": "Kalibr missiles",
+        "label": "WEAPON",
+        "start": 580,
+        "end": 595
+      },
+      {
+        "text": "Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 866,
+        "end": 882
+      },
+      {
+        "text": "Russian Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 894,
+        "end": 918
+      },
+      {
+        "text": "cruise missile",
+        "label": "WEAPON",
+        "start": 1013,
+        "end": 1027
+      },
+      {
+        "text": "Baltic Fleet",
+        "label": "MIL_ORG",
+        "start": 1180,
+        "end": 1192
+      },
+      {
+        "text": "Black Sea Fleet",
+        "label": "MIL_ORG",
+        "start": 1231,
+        "end": 1246
+      },
+      {
+        "text": "Kalibr",
+        "label": "WEAPON",
+        "start": 1531,
+        "end": 1537
+      },
+      {
+        "text": "cruise missiles",
+        "label": "WEAPON",
+        "start": 1538,
+        "end": 1553
+      }
+    ]
+  },
+  {
+    "text": "MOSCOW, October 15. /TASS/. Russian forces stopped operations of two Ukrainian sabotage groups in the Alyoshkinsky Island in the Kherson area, the Russian Defense Ministry said. \"Operations of two Ukrainian sabotage groups were stopped in the Alyoshkinsky Island in the Kherson area,\" it said in a statement. The ministry also said fire assaults over the past day killed up to 20 Ukrainian servicemen and two motor vehicles.",
+    "entities": [
+      {
+        "text": "Russian Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 147,
+        "end": 171
+      }
+    ]
+  },
+  {
+    "text": "MOSCOW, March 5. /TASS/. The Russian army on March 5 destroyed one Mi-8 helicopter and four Sukhoi-27 jets of the Ukrainian air force and one Bayraktar TB-2 drone, Russian Defense Ministry spokesman Igor Konashenkov told the media on Saturday. \"More strikes against Ukrainian military infrastructure were carried out today. On March 5 alone, the Russian forces destroyed five radars and two air defense missile systems Buk M-1. In an air clash near Zhitomir four Ukrainian Sukhoi-27 jets were shot down. The air defense system downed one Sukhoi-25 plane near Nezhin. Also, the air defense forces destroyed one Ukrainian Mi-8 helicopter and one Bayraktar TB-2 drone,\" he said. Russian President Vladimir Putin on February 24 launched a special military operation in Ukraine following a request for assistance from the leaders of the Donbass republics. He said Moscow had no plans for an occupation of Ukrainian territories. The sole purpose is the country’s demilitarization and denazification. The Russian Defense Ministry says its forces are not attacking cities. Their focus is entirely on military infrastructures. The civilian population is not in danger.",
+    "entities": [
+      {
+        "text": "army",
+        "label": "MIL_UNIT",
+        "start": 37,
+        "end": 41
+      },
+      {
+        "text": "drone",
+        "label": "WEAPON",
+        "start": 157,
+        "end": 162
+      },
+      {
+        "text": "Russian Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 164,
+        "end": 188
+      },
+      {
+        "text": "Buk",
+        "label": "WEAPON",
+        "start": 419,
+        "end": 422
+      },
+      {
+        "text": "air defense system",
+        "label": "WEAPON",
+        "start": 508,
+        "end": 526
+      },
+      {
+        "text": "drone",
+        "label": "WEAPON",
+        "start": 659,
+        "end": 664
+      },
+      {
+        "text": "Russian Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 998,
+        "end": 1022
+      }
+    ]
+  },
+  {
+    "text": "MOSCOW, December 18. /TASS/. The number of military exercises staged by NATO near Russian borders reached forty per year, Chief of the Russian General Staff Valery Gerasimov said at the briefing for foreign military attaches. \"Intensified activity of NATO near Russian borders is noted amid higher tension. The number of large-scale military exercises of alliance’s member-countries reached forty activities per year. Numerous military contingents are staged near our borders on a permanent basis. The anti-Russian rhetoric is confirmed by the Steadfast Defender, the large-scale exercise of this year. All the countries of the alliance were involved in it, with practicing of issues of large-scale combat operations in the European continent,\" Gerasimov said. Finland and Sweden became full-fledged members of NATO and the total number of member-countries reach 32 as a result of the \"open doors\" policy implementation in the alliance, he added.",
+    "entities": [
+      {
+        "text": "NATO",
+        "label": "MIL_ORG",
+        "start": 72,
+        "end": 76
+      },
+      {
+        "text": "Russian General Staff",
+        "label": "MIL_ORG",
+        "start": 135,
+        "end": 156
+      },
+      {
+        "text": "NATO",
+        "label": "MIL_ORG",
+        "start": 251,
+        "end": 255
+      },
+      {
+        "text": "NATO",
+        "label": "MIL_ORG",
+        "start": 811,
+        "end": 815
+      }
+    ]
+  },
+  {
+    "text": "ROSTOV-ON-DON, October 3. /TASS/. The crews of the Russian Black Sea Fleet’s submarines Krasnodar and Novorossiysk have started accomplishing training missions in the Black Sea, Fleet spokesman Alexei Rulev said on Wednesday. \"The submarines Krasnodar and Novorossiysk have started performing assigned tasks in accordance with the combat training plan,\" Rulev said. The submarines have made a passage to the Black Sea naval ranges where they have started to accomplish missions in the surface and submerged positions. In particular, the submarines’ personnel are holding drills to practice ship control and the algorithm of actions to submerge to various depths, from the periscope to the operational levels, using different methods: while adrift and on the move. The Krasnodar and the Novorossiysk are Project 636.3 ‘Varshavyanka’ diesel-electric submarines making part of the 4th separate submarine brigade within the Russian Black Sea Fleet. Project 636 submarines are considered to be the most noiseless among Russian conventional subs. They have been dubbed the ‘Black Hole’ for their unique quietness. They are furnished with modern radar and communications systems, the sonar, 533mm torpedoes and Kalibr cruise missiles.",
+    "entities": [
+      {
+        "text": "Black Sea Fleet",
+        "label": "MIL_ORG",
+        "start": 59,
+        "end": 74
+      },
+      {
+        "text": "brigade",
+        "label": "MIL_UNIT",
+        "start": 901,
+        "end": 908
+      },
+      {
+        "text": "Black Sea Fleet",
+        "label": "MIL_ORG",
+        "start": 928,
+        "end": 943
+      },
+      {
+        "text": "Kalibr",
+        "label": "WEAPON",
+        "start": 1204,
+        "end": 1210
+      },
+      {
+        "text": "cruise missiles",
+        "label": "WEAPON",
+        "start": 1211,
+        "end": 1226
+      }
+    ]
+  },
+  {
+    "text": "VLADIVOSTOK, January 26. /TASS/. Long-range anti-submarine Tu-142МЗ planes of the Pacific Fleet have performed a scheduled flight over the Bering and the Chukchi Seas, the press service of the Eastern Military District reported on Tuesday. \"On January 26, 2021, two long-range anti-submarine Tu-142МЗ planes of naval aviation of the Pacific Fleet performed a scheduled flight over the waters of the Bering and the Chukchi Seas. The mission time surpassed 11 hours. During this time they covered over 8,000 kilometers,\" the press service reported.",
+    "entities": [
+      {
+        "text": "Pacific Fleet",
+        "label": "MIL_ORG",
+        "start": 82,
+        "end": 95
+      },
+      {
+        "text": "Eastern Military District",
+        "label": "MIL_ORG",
+        "start": 193,
+        "end": 218
+      },
+      {
+        "text": "Pacific Fleet",
+        "label": "MIL_ORG",
+        "start": 333,
+        "end": 346
+      }
+    ]
+  },
+  {
+    "text": "MOSCOW, April 2. /TASS/. Russia’s Western grouping of troops destroyed up to 30 military personnel of the Ukrainian armed forces in a day, as well as three armored vehicles, two cars and a D-30 howitzer in the Kupyansk area, Defense Ministry Spokesman Lieutenant-General Igor Konashenkov reported on Sunday. \"In the Kupyansk are, using army aviation strikes and artillery fire the Western Group of Forces inflicted defeat on units of the Ukrainian armed forces in the areas of the settlements of Sinkovka, Olshany and Krakhmalnoye in the Kharkov region. Up to 30 Ukrainian servicemen, three armored combat vehicles, two cars, and a D-30 howitzer were destroyed in a day,\" he said at a briefing on the course of the special military operation.",
+    "entities": [
+      {
+        "text": "Ukrainian armed forces",
+        "label": "MIL_ORG",
+        "start": 106,
+        "end": 128
+      },
+      {
+        "text": "howitzer",
+        "label": "WEAPON",
+        "start": 194,
+        "end": 202
+      },
+      {
+        "text": "Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 225,
+        "end": 241
+      },
+      {
+        "text": "army",
+        "label": "MIL_UNIT",
+        "start": 336,
+        "end": 340
+      },
+      {
+        "text": "Group of Forces",
+        "label": "MIL_UNIT",
+        "start": 389,
+        "end": 404
+      },
+      {
+        "text": "Ukrainian armed forces",
+        "label": "MIL_ORG",
+        "start": 438,
+        "end": 460
+      },
+      {
+        "text": "howitzer",
+        "label": "WEAPON",
+        "start": 637,
+        "end": 645
+      }
+    ]
+  },
+  {
+    "text": "MOSCOW, July 29. /TASS/. The novel coronavirus pandemic complicated preparations for the Army-2020 defense forum, as only 35 states out of the 133 invited have confirmed the participation of their delegations, a senior Russian Defense Ministry official said in an interview published by the Krasnaya Zvezda newspaper on Wednesday. \"Difficult epidemiological situation undoubtedly complicated preparations for the forum, particularly with regard to the foreign states’ participation. Official invitations were send to defense chiefs of 133 states. By now, 35 states confirmed the participation of their delegations,\" said Col. Oleg Kulakovsky, the head of the exhibitions department at the Russian Defense Ministry’s Main Directorate of scientific research and engineering support of advanced technologies (innovative research). According to Kulakovsky, at least 11 states (Armenia, Belarus, Brazil, Greece, India, Iran, Kazakhstan, China, Sri Lanka, South Africa and South Ossetia) will send high-level delegations to the event. Four countries have already organized preparations of their national displays as part of the forthcoming military forum. \"The novel coronavirus epidemiological situation in Russia has improved. It has also stabilized in certain countries, and coronavirus restrictions are being eased. Work with foreign states continues,\" Kulakovsky said, adding that sanitary and epidemiological issues will be treated with full seriousness during the forum. \"The forum will be the first large-scale international exhibition in Russia in 2020, held after quarantine restrictions were lifted in Russia and worldwide,\" he went on. According to the official, at least four types of preventive measures will be in place during the forum: barring people displaying symptoms of respiratory viral infection from the event, social distancing of 1.5 meters, use of personal protective equipment and disinfection. \"The entire set of precautions has been carefully thought-out, and we are convinced that it would ensure the safety of all groups of participants and visitors and will not affect the quality of the forum’s events,\" the official added. The Army-2020 international military and technical forum will run next month at the Patriot military-patriotic park, the Kubinka airfield, the Alabino and Ashuluk practice ranges and in Russia’s military districts. One of the forum’s highlights will be the presentation of a unique anti-UAV system at the Ashuluk training ground in south Russia. On top of that, the forum’s business schedule lists more than 170 events.",
+    "entities": [
+      {
+        "text": "Army",
+        "label": "MIL_UNIT",
+        "start": 89,
+        "end": 93
+      },
+      {
+        "text": "Russian Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 219,
+        "end": 243
+      },
+      {
+        "text": "Russian Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 689,
+        "end": 713
+      },
+      {
+        "text": "Army",
+        "label": "MIL_UNIT",
+        "start": 2156,
+        "end": 2160
+      },
+      {
+        "text": "Patriot",
+        "label": "WEAPON",
+        "start": 2236,
+        "end": 2243
+      },
+      {
+        "text": "UAV",
+        "label": "WEAPON",
+        "start": 2439,
+        "end": 2442
+      }
+    ]
+  },
+  {
+    "text": "MOSCOW, February 15. /TASS/. The latest Voronezh-type radars will replace all the Russian existing airspace control systems, Chief of the Space Troops’ Main Center for Missile Attack Warning within Russia’s Aerospace Force Colonel Andrei Revenok said on Monday. \"In the future, new Voronezh-type radars are set to replace all the existing Dnepr, Daryal and Volga stations,\" the colonel said in an interview with the Defense Ministry’s Krasnaya Zvezda newspaper. Early warning radars are designated to get and provide data on missile launches and missile flight paths to warn about a strike against state and military command centers. They also provide data on space objects for space control. Voronezh radars comprise the basis of the ground-based echelon of Russia’s missile attack early warning system.",
+    "entities": [
+      {
+        "text": "Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 416,
+        "end": 432
+      }
+    ]
+  },
+  {
+    "text": "MOSCOW, June 8. /TASS/. Chiefs of general staffs of Russia and the United States will have a working meeting in Helsinki on Friday, defense officials from the two states’ said. A Russian Defense Ministry official told reporters that Gen. Valery Gerasimov, the chief of the General Staff of the Armed Forces of Russia, would meet with Gen. Joseph Dunford, the chairman of US Joint Chiefs of Staff, in the Finnish capital to \"discuss situation in crisis-hit regions and possible steps to de-escalate tensions.\" Joint Staff Spokesperson Patrick Ryder said in a statement that \"the two military leaders will discuss the deconfliction of Coalition and Russian operations in Syria, and exchange views of the state of US-Russia military relations and the current international security situation in Europe and other key regions.\" Dunford, who is now on a visit to Finland, met with Commander of the Finnish Defense Forces Gen. Jarmo Lindberg on Thursday. He is also expected to meet with Finnish President Sauli Niinisto. Gerasimov is also expected to meet with Niinisto and Lindberg during his visit to Finland. Reuters reported on Thursday, citing Finnish military officials, that the meeting was being organized. Commenting on the possible talks, CNN said the US administration sees Gerasimov as \"a key route to getting any US military message to the highest levels of the Russian government, including President Vladimir Putin.\".",
+    "entities": [
+      {
+        "text": "Russian Defense Ministry",
+        "label": "MIL_ORG",
+        "start": 179,
+        "end": 203
+      },
+      {
+        "text": "General Staff",
+        "label": "MIL_ORG",
+        "start": 273,
+        "end": 286
+      },
+      {
+        "text": "Joint Staff",
+        "label": "MIL_ORG",
+        "start": 509,
+        "end": 520
+      }
+    ]
+  }
+]
